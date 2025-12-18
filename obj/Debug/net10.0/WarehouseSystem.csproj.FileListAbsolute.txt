@@ -1,0 +1,14 @@
+C:\Users\FostersPC\Desktop\пк5\WarehouseSystem\bin\Debug\net10.0\WarehouseSystem.exe
+C:\Users\FostersPC\Desktop\пк5\WarehouseSystem\bin\Debug\net10.0\WarehouseSystem.deps.json
+C:\Users\FostersPC\Desktop\пк5\WarehouseSystem\bin\Debug\net10.0\WarehouseSystem.runtimeconfig.json
+C:\Users\FostersPC\Desktop\пк5\WarehouseSystem\bin\Debug\net10.0\WarehouseSystem.dll
+C:\Users\FostersPC\Desktop\пк5\WarehouseSystem\bin\Debug\net10.0\WarehouseSystem.pdb
+C:\Users\FostersPC\Desktop\пк5\WarehouseSystem\obj\Debug\net10.0\WarehouseSystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\FostersPC\Desktop\пк5\WarehouseSystem\obj\Debug\net10.0\WarehouseSystem.AssemblyInfoInputs.cache
+C:\Users\FostersPC\Desktop\пк5\WarehouseSystem\obj\Debug\net10.0\WarehouseSystem.AssemblyInfo.cs
+C:\Users\FostersPC\Desktop\пк5\WarehouseSystem\obj\Debug\net10.0\WarehouseSystem.csproj.CoreCompileInputs.cache
+C:\Users\FostersPC\Desktop\пк5\WarehouseSystem\obj\Debug\net10.0\WarehouseSystem.dll
+C:\Users\FostersPC\Desktop\пк5\WarehouseSystem\obj\Debug\net10.0\refint\WarehouseSystem.dll
+C:\Users\FostersPC\Desktop\пк5\WarehouseSystem\obj\Debug\net10.0\WarehouseSystem.pdb
+C:\Users\FostersPC\Desktop\пк5\WarehouseSystem\obj\Debug\net10.0\WarehouseSystem.genruntimeconfig.cache
+C:\Users\FostersPC\Desktop\пк5\WarehouseSystem\obj\Debug\net10.0\ref\WarehouseSystem.dll
